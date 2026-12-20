@@ -1,6 +1,7 @@
 # q-rv.github.io
 
-Static redirect site forwarding all paths, queries, and hashes from `q-rv.github.io` to [q78717.github.io](https://q78717.github.io/).
+Static redirect site.
 
-- `index.html` / `404.html`: Meta-refresh + JS `location.replace` redirect preserving deep links, with light/dark fallback styling.
+- `index.html`: the front page forwards to [rvonai.com](https://rvonai.com/).
+- `404.html`: every other address forwards to the same path, query and hash on [q78717.github.io](https://q78717.github.io/), so old deep links keep working.
 - `.nojekyll`: Disables Jekyll processing on GitHub Pages.
